@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>디엘릭서 브라운 효소 | 300만 역가의 힘</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans KR', sans-serif; background-color: #f9f9f9; color: #333; }
+        .section-title { font-weight: 900; line-height: 1.3; }
+        .accent-color { color: #8B4513; } /* 브라운 효소 아이덴티티 컬러 */
+        .bg-accent { background-color: #8B4513; }
+        .highlight { position: relative; z-index: 1; }
+        .highlight::after { content: ""; position: absolute; left: 0; bottom: 4px; width: 100%; height: 12px; background: rgba(139, 69, 19, 0.2); z-index: -1; }
+        .fade-in { opacity: 0; transform: translateY(20px); transition: all 0.8s ease-out; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+        html { scroll-behavior: smooth; }
+        .buy-button {
+            display: inline-block;
+            background-color: #8B4513;
+            color: white;
+            padding: 1.25rem 2rem;
+            border-radius: 9999px;
+            font-weight: 700;
+            font-size: 1.15rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s;
+            text-decoration: none;
+            text-align: center;
+            width: 100%;
+            max-width: 320px;
+        }
+        .buy-button:hover {
+            transform: scale(1.05);
+            background-color: #6F370F;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- 1. Intro / Hook Section -->
+    <section class="relative bg-white pt-16 pb-24 overflow-hidden">
+        <div class="container mx-auto px-4 text-center">
+            <span class="inline-block px-4 py-1 mb-6 border border-[#8B4513] text-[#8B4513] text-sm font-bold rounded-full">NATURAL FERMENTED ENZYME</span>
+            <h1 class="section-title text-4xl md:text-6xl mb-8">
+                단순 함량이 아닙니다.<br>
+                실제 검사 <span class="accent-color">'300만 역가'</span>의 힘
+            </h1>
+            <p class="text-lg md:text-xl text-gray-600 mb-10">소화의 격이 다른 프리미엄, 디엘릭서 브라운 효소</p>
+            
+            <!-- 상단 구매 버튼 그룹 삭제됨: 고객이 내용을 먼저 보도록 유도 -->
+
+            <div class="max-w-4xl mx-auto rounded-2xl overflow-hidden shadow-2xl transition-transform hover:scale-[1.02]">
+                <img src="images/효소8.jpg" alt="디엘릭서 브라운 효소 메인" class="w-full object-cover" onerror="this.src='https://via.placeholder.com/800x1000?text=Product+Image'">
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Problem Recognition (Pain Point) -->
+    <section class="bg-gray-50 py-24">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <div class="text-center mb-16">
+                <h2 class="section-title text-3xl md:text-4xl mb-4 text-red-700">왜 먹어도 피곤하고 속은 늘 답답할까요?</h2>
+                <p class="text-gray-500">당신이 놓치고 있던 '효소 파산'의 신호입니다.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <img src="images/효소6.jpg" alt="효소 부족 증상" class="rounded-xl shadow-lg w-full" onerror="this.src='https://via.placeholder.com/600x600?text=Symptom+Checklist'">
+                <div class="space-y-6">
+                    <div class="flex items-start space-x-4 p-4 bg-white rounded-lg shadow-sm border-l-4 border-red-500">
+                        <span class="text-2xl">⚠️</span>
+                        <div>
+                            <h4 class="font-bold">소화 및 대사기능 장애</h4>
+                            <p class="text-sm text-gray-600">음식물 분해가 안 되어 하루 종일 더부룩함</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4 p-4 bg-white rounded-lg shadow-sm border-l-4 border-red-500">
+                        <span class="text-2xl">⚠️</span>
+                        <div>
+                            <h4 class="font-bold">면역력 저하 및 만성피로</h4>
+                            <p class="text-sm text-gray-600">좋은 음식을 먹어도 영양 흡수가 되지 않음</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4 p-4 bg-white rounded-lg shadow-sm border-l-4 border-red-500">
+                        <span class="text-2xl">⚠️</span>
+                        <div>
+                            <h4 class="font-bold">기억력 감퇴 및 무기력</h4>
+                            <p class="text-sm text-gray-600">에너지가 뇌로 가지 못하고 소화에만 낭비됨</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Scientific Proof (Theory) -->
+    <section class="py-24 bg-white">
+        <div class="container mx-auto px-4 max-w-5xl text-center">
+            <h2 class="section-title text-3xl md:text-4xl mb-12">
+                "평생 만들어지는 효소의 양은 <span class="highlight text-red-600">한정적</span>입니다."
+            </h2>
+            <div class="flex flex-col md:flex-row items-center gap-12 bg-gray-50 p-8 rounded-3xl">
+                <div class="w-full md:w-1/2">
+                    <img src="images/효소4.jpg" alt="에드워드 하웰 박사 이론" class="rounded-2xl shadow-md w-full" onerror="this.src='https://via.placeholder.com/500x700?text=Scientific+Theory'">
+                </div>
+                <div class="w-full md:w-1/2 text-left">
+                    <h3 class="text-2xl font-bold mb-6">효소 영양학의 핵심, '잠재 효소'</h3>
+                    <p class="text-gray-700 leading-relaxed mb-6 text-lg">
+                        세계적 학자 에드워드 하웰 박사는 주장합니다.<br>
+                        <strong>"현대인은 효소의 80%를 소화에만 씁니다."</strong><br><br>
+                        소화에 효소를 다 써버리면 내 몸을 고치는 대사 효소가 바닥납니다. 외부에서 효소를 채워주는 것이 건강의 시작입니다.
+                    </p>
+                    <div class="p-4 bg-white border border-gray-200 rounded-lg italic text-gray-500 text-sm">
+                        * 나이가 들수록 체내 효소 보유량은 급격히 감소합니다. (70대는 20대의 1/30 수준)
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. USP 1: High Potency -->
+    <section class="py-24 bg-accent text-white overflow-hidden">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-5xl font-black mb-12 uppercase tracking-tighter">
+                Unbeatable Activity<br>
+                압도적 활성 수치
+            </h2>
+            <div class="max-w-4xl mx-auto bg-white p-2 rounded-2xl shadow-2xl">
+                <img src="images/효소10.jpg" alt="시험성적서 300만" class="w-full rounded-xl" onerror="this.src='https://via.placeholder.com/800x600?text=Lab+Report'">
+            </div>
+            <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8 max-w-2xl mx-auto">
+                <div class="bg-white/10 p-6 rounded-xl backdrop-blur-md">
+                    <p class="text-sm opacity-80 mb-2">탄수화물 분해효소</p>
+                    <p class="text-4xl font-black">3,000,000+</p>
+                    <p class="text-sm mt-2">α-아밀라아제 (포당)</p>
+                </div>
+                <div class="bg-white/10 p-6 rounded-xl backdrop-blur-md">
+                    <p class="text-sm opacity-80 mb-2">단백질 분해효소</p>
+                    <p class="text-4xl font-black">5,000+</p>
+                    <p class="text-sm mt-2">프로테아제 (포당)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. USP 2: Triple Action -->
+    <section class="py-24 bg-white">
+        <div class="container mx-auto px-4 text-center max-w-5xl">
+            <h2 class="section-title text-3xl md:text-4xl mb-16 text-[#8B4513]">탄·단·지 3중 철벽 분해 시스템</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-8 border border-gray-100 rounded-3xl hover:border-[#8B4513] transition-all group">
+                    <img src="images/효소3.jpg" alt="소화효소 종류" class="w-24 mx-auto mb-6 group-hover:scale-110 transition-transform">
+                    <h4 class="text-xl font-bold mb-4">탄수화물 분해</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed">한국인 주식인 밥, 떡, 빵을 포도당으로 분해하여 에너지화</p>
+                </div>
+                <div class="p-8 border border-gray-100 rounded-3xl hover:border-[#8B4513] transition-all group">
+                    <img src="images/효소11.jpg" alt="3중 효소" class="w-24 mx-auto mb-6 group-hover:scale-110 transition-transform">
+                    <h4 class="text-xl font-bold mb-4">단백질 분해</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed">고기 섭취 후 더부룩함의 원인인 단백질을 아미노산으로 쪼갬</p>
+                </div>
+                <div class="p-8 border border-gray-100 rounded-3xl hover:border-[#8B4513] transition-all group">
+                    <img src="images/효소9.jpg" alt="지방 분해 리파아제" class="w-24 mx-auto mb-6 group-hover:scale-110 transition-transform">
+                    <h4 class="text-xl font-bold mb-4">지방 분해</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed">기름진 야식과 외식에도 속 편하게, 리파아제 함유</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. USP 3: Synergetic Ingredients -->
+    <section class="py-24 bg-gray-50">
+        <div class="container mx-auto px-4 max-w-5xl">
+            <div class="flex flex-col md:flex-row gap-12 items-center">
+                <div class="w-full md:w-1/2">
+                    <img src="images/효소12.jpg" alt="혈당 상승 완화 원료" class="rounded-3xl shadow-xl w-full" onerror="this.src='https://via.placeholder.com/600x600?text=Blood+Sugar+Care'">
+                </div>
+                <div class="w-full md:w-1/2">
+                    <h2 class="section-title text-3xl mb-8">소화 그 이상,<br><span class="accent-color">혈당까지</span> 생각한 배합</h2>
+                    <ul class="space-y-6">
+                        <li class="flex items-center space-x-4">
+                            <span class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-sm">🌿</span>
+                            <div>
+                                <h5 class="font-bold">돼지감자 / 여주 / 바나바잎</h5>
+                                <p class="text-sm text-gray-500">식후 당 흡수 속도를 늦추고 혈당 밸런스 유지</p>
+                            </div>
+                        </li>
+                        <li class="flex items-center space-x-4">
+                            <span class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-sm">🍊</span>
+                            <div>
+                                <h5 class="font-bold">진피 / 매실 / 감초</h5>
+                                <p class="text-sm text-gray-500">동의보감에서 찾은 소화의 지혜, 위장 운동 리듬 개선</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Usage & Timing -->
+    <section class="py-24 bg-white">
+        <div class="container mx-auto px-4 text-center max-w-4xl">
+            <h2 class="section-title text-3xl mb-12">가장 효과적인 골든 타임, <span class="highlight italic">'식전 한 포'</span></h2>
+            <div class="bg-blue-50 p-8 rounded-3xl border border-blue-100 mb-12">
+                <div class="flex flex-col md:flex-row gap-8 items-center">
+                    <img src="images/효소7.jpg" alt="섭취 타이밍" class="w-full md:w-1/2 rounded-2xl" onerror="this.src='https://via.placeholder.com/500x300?text=Timing'">
+                    <div class="text-left">
+                        <h4 class="text-xl font-bold mb-4">왜 식전인가요?</h4>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            음식물이 위에 머무는 약 2~4시간 동안 우리 몸의 효소는 가동되지 않습니다. 식전에 미리 섭취하면 위에서부터 소화를 도와 위의 부담을 획기적으로 낮춥니다.
+                        </p>
+                        <p class="text-blue-600 font-bold">✓ 정제 효소 0%, 자연 발효의 부드러움</p>
+                    </div>
+                </div>
+            </div>
+            <img src="images/효소13.jpg" alt="자연 유래 원료" class="w-full rounded-3xl opacity-90" onerror="this.src='https://via.placeholder.com/800x200?text=Natural+Ingredients'">
+        </div>
+    </section>
+
+    <!-- 8. FAQ Section -->
+    <section id="faq-section" class="py-24 bg-gray-50 border-t border-gray-200">
+        <div class="container mx-auto px-4 text-center max-w-4xl">
+            <h2 class="section-title text-3xl md:text-4xl mb-12">자주 묻는 질문 (FAQ)</h2>
+            <div class="bg-white rounded-3xl shadow-xl p-4 md:p-8">
+                <img src="images/FAQ.jpg" alt="자주 묻는 질문" class="w-full rounded-2xl" onerror="this.src='https://via.placeholder.com/800x1200?text=FAQ+Image'">
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Product Details Section -->
+    <section id="product-detail-section" class="py-24 bg-white border-t border-gray-200">
+        <div class="container mx-auto px-4 text-center max-w-4xl">
+            <h2 class="section-title text-3xl md:text-4xl mb-12">제품 상세 정보</h2>
+            <div class="rounded-3xl shadow-lg overflow-hidden border border-gray-100">
+                <img src="images/제품상세보기.jpg" alt="제품 상세 정보" class="w-full" onerror="this.src='https://via.placeholder.com/800x2000?text=Product+Details+Image'">
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Footer CTA -->
+    <section class="py-24 bg-gray-900 text-white relative overflow-hidden text-center">
+        <div class="container mx-auto px-4 relative z-10">
+            <h2 class="section-title text-3xl md:text-5xl mb-8">내일 아침이 달라지는 기적,<br>지금 경험하세요.</h2>
+            <p class="text-gray-400 mb-12 max-w-lg mx-auto">
+                탄수화물 공화국 한국인을 위해 탄생한 프리미엄 브라운 효소.<br>
+                당신의 소중한 대사 에너지를 지켜드립니다.
+            </p>
+            
+            <div class="flex flex-col gap-10 items-center">
+                <!-- 하단 구매 버튼 그룹 (유지됨) -->
+                <div class="flex flex-col md:flex-row justify-center items-center gap-6 w-full max-w-2xl">
+                    <a href="https://vcshop.gcoop.com/kr/nonMemberOrder?no=388&signature=e7f26e9c2432d76ab5e55c51df0433b83bdbd46c88a6e144d9ed61d8a5eb82fe" class="buy-button">
+                        브라운효소(1개월분) 구매하기 →
+                    </a>
+                    <a href="https://vcshop.gcoop.com/kr/nonMemberOrder?no=388&signature=e7f26e9c2432d76ab5e55c51df0433b83bdbd46c88a6e144d9ed61d8a5eb82fe" class="buy-button border-2 border-[#8B4513] bg-white !text-[#8B4513] hover:!bg-[#8B4513] hover:!text-white">
+                        브라운효소(2개월분) 구매하기 →
+                    </a>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="#product-detail-section" class="bg-white/10 px-6 py-4 rounded-full font-bold text-lg hover:bg-white/20 transition-all border border-white/20">
+                        제품 상세 정보
+                    </a>
+                    <a href="#faq-section" class="bg-white/10 px-6 py-4 rounded-full font-bold text-lg hover:bg-white/20 transition-all border border-white/20">
+                        FAQ 확인
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- Decorative Background Circles -->
+        <div class="absolute top-0 right-0 w-64 h-64 bg-accent opacity-10 rounded-full -mr-32 -mt-32"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-accent opacity-5 rounded-full -ml-48 -mb-48"></div>
+    </section>
+
+    <footer class="bg-gray-100 py-12 text-center text-gray-400 text-sm">
+        <div class="container mx-auto px-4">
+            <p class="mb-2">본 자료는 내부 교육용 자료를 바탕으로 재구성된 기획안입니다.</p>
+            <p>&copy; 2024 GCOOP THE ELIXIR. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // 간단한 페이드인 애니메이션 스크립트
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section, div.container > div').forEach(el => {
+            el.classList.add('fade-in');
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
